@@ -1,0 +1,29 @@
+char a = 23;
+b = 15;
+for (int i = 0; i <= 2; i++)
+{
+break;
+34;
+}
+while (1 // не хватает )
+{
+	break;
+	do_something;
+}
+do
+{
+	something;
+} while1);
+//comment
+switch (something)
+{
+case(1)
+}
+/* comment
+and comment
+*/
+string st[10];
+char *de;
+int *dest[231];
+
+break;
